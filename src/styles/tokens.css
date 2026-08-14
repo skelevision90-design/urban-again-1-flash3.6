@@ -1,0 +1,79 @@
+/* ==========================================================================
+   URBAN VITAL — DESIGN TOKENS
+   Single Source of Truth for Brand Colors, Typography, Spacing, and Elevation.
+   ========================================================================== */
+
+:root {
+  /* Master Brief Color Tokens */
+  --cream: #F8F3E9;     /* page bg */
+  --ink: #2A2521;       /* text */
+  --berry: #E2606B;     /* Sprout accent 1 */
+  --leaf: #8CC79B;      /* Sprout accent 2 */
+  --malt: #C0812F;      /* Gold accent 1 */
+  --gold: #D9A84E;      /* Gold accent 2 / Core accent 2 */
+  --cocoa: #4A2C1F;     /* Junior accent 1 */
+  --copper: #B4643C;    /* Junior accent 2 */
+  --vanilla: #E9DABC;   /* Core accent 1 */
+
+  /* Legacy & Alias Tokens */
+  --paper: var(--cream);
+  --brand-cream: var(--cream);
+  --brand-forest: #2A2521;
+  --brand-sage: var(--leaf);
+  --white: #FFFFFF;
+
+  /* Opacity Tiers (Master Brief) */
+  --ink-primary: rgba(42, 37, 33, 1);
+  --ink-secondary: rgba(42, 37, 33, 0.78);
+  --ink-tertiary: rgba(42, 37, 33, 0.55);
+
+  --white-primary: rgba(255, 255, 255, 1);
+  --white-secondary: rgba(255, 255, 255, 0.8);
+  --white-tertiary: rgba(255, 255, 255, 0.6);
+
+  /* Variant Accent Pairs */
+  --sprout-primary: var(--berry);
+  --sprout-secondary: var(--leaf);
+  
+  --gold-primary: var(--malt);
+  --gold-secondary: var(--gold);
+
+  --junior-primary: var(--cocoa);
+  --junior-secondary: var(--copper);
+
+  --core-primary: var(--vanilla);
+  --core-secondary: var(--gold);
+
+  /* Typography Families (Anchor = Fraunces, Body = Nunito Sans) */
+  --font-headline: 'Fraunces', Georgia, serif;
+  --font-display: 'Fraunces', Georgia, serif;
+  --font-editorial: 'Fraunces', Georgia, serif;
+  --font-body: 'Nunito Sans', system-ui, -apple-system, sans-serif;
+
+  /* Spacing System */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-24: 96px;
+
+  /* Radius Tokens */
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-pill: 9999px;
+
+  /* Shadow & Depth Tokens */
+  --shadow-sm: 0 2px 4px rgba(42, 37, 33, 0.04);
+  --shadow-md: 0 8px 16px rgba(42, 37, 33, 0.06), 0 2px 4px rgba(42, 37, 33, 0.04);
+  --shadow-lg: 0 16px 32px rgba(42, 37, 33, 0.08), 0 4px 8px rgba(42, 37, 33, 0.04);
+  --shadow-hover: 0 20px 40px rgba(42, 37, 33, 0.12), 0 6px 12px rgba(42, 37, 33, 0.06);
+
+  /* Motion */
+  --transition-fast: 150ms cubic-bezier(0, 0, 0.2, 1);
+  --transition-normal: 250ms cubic-bezier(0, 0, 0.2, 1);
+}
